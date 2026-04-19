@@ -1,0 +1,24 @@
+Copyright (c) 2026 takehiti
+All Rights Reserved.
+
+This repository distributes compiled application binaries (APK) of Mandor.
+The source code is kept in a separate private repository.
+
+Permitted:
+  - Downloading and installing the APK for personal, non-commercial use.
+
+Prohibited without explicit written permission from the copyright holder:
+  - Redistributing the APK in any form, including mirroring, re-uploading
+    to app stores, or bundling in other software.
+  - Reverse-engineering, decompiling, disassembling, or otherwise attempting
+    to derive the source code from the binary.
+  - Using any portion of the APK (including icons, assets, UI designs, or
+    prompt patterns) in derivative works.
+  - Commercial use of any kind (including paid distribution, advertising-
+    supported distribution, or use within a for-profit service).
+
+No warranty. The software is offered "as is" and the copyright holder
+disclaims all liability for any damages arising from its use.
+
+This license may be updated without notice as the product approaches
+commercial release.
